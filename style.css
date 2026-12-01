@@ -1,0 +1,97 @@
+/* Wrapper to stack calculator and history panel vertically */
+.app-wrapper {
+  width: 100%;
+  max-width: 340px;
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* History Panel matching the retro galaxy frame */
+.history-panel {
+  width: 100%;
+  padding: 16px;
+  border-radius: 16px;
+  background: linear-gradient(160deg, #100820 0%, #070510 100%);
+  border: 2px solid #38bdf8;
+  box-shadow:
+    0 0 18px rgba(56, 189, 248, 0.25),
+    5px 5px 0px #9333ea;
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed #7e22ce;
+}
+
+.history-header h2 {
+  font-size: 0.95rem;
+  letter-spacing: 1.5px;
+  color: #7dd3fc;
+  text-shadow: 0 0 6px rgba(125, 211, 252, 0.45);
+}
+
+.btn-mini {
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid #ec4899;
+  background-color: #2a0d38;
+  color: #f9a8d4;
+  font-family: inherit;
+  font-size: 0.75rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-mini:hover {
+  background-color: #ec4899;
+  color: #05040a;
+}
+
+/* Scrollable History List */
+.history-list {
+  list-style: none;
+  max-height: 160px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.history-item {
+  padding: 8px 10px;
+  border-radius: 8px;
+  background-color: #130b24;
+  border-left: 3px solid #ec4899;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.history-item:hover {
+  border-left-color: #38bdf8;
+  background-color: #1c1035;
+}
+
+.history-expr {
+  color: #c4b5fd;
+}
+
+.history-res {
+  color: #f472b6;
+  font-weight: bold;
+}
+
+.history-empty {
+  font-size: 0.85rem;
+  color: #6b7280;
+  text-align: center;
+  padding: 8px 0;
+}

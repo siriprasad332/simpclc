@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Retro Galaxy Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app-wrapper">
+    <!-- Retro Galaxy Calculator -->
+    <section class="calculator">
+      <div class="display">
+        <div id="display-value" class="display-value">0</div>
+      </div>
+
+      <div class="keys">
+        <button class="btn btn-clear" data-action="clear">AC</button>
+        <button class="btn btn-operand" data-value="(">(</button>
+        <button class="btn btn-operator" data-value="/">÷</button>
+
+        <button class="btn btn-operand" data-value="7">7</button>
+        <button class="btn btn-operand" data-value="8">8</button>
+        <button class="btn btn-operand" data-value="9">9</button>
+        <button class="btn btn-operator" data-value="*">×</button>
+
+        <button class="btn btn-operand" data-value="4">4</button>
+        <button class="btn btn-operand" data-value="5">5</button>
+        <button class="btn btn-operand" data-value="6">6</button>
+        <button class="btn btn-operator" data-value="-">−</button>
+
+        <button class="btn btn-operand" data-value="1">1</button>
+        <button class="btn btn-operand" data-value="2">2</button>
+        <button class="btn btn-operand" data-value="3">3</button>
+        <button class="btn btn-operator" data-value="+">+</button>
+
+        <button class="btn btn-operand" data-value="0">0</button>
+        <button class="btn btn-operand" data-value=".">.</button>
+        <button class="btn btn-operand" data-value=")">)</button>
+        <button class="btn btn-equals" data-action="equals">=</button>
+      </div>
+    </section>
+
+    <!-- Calculation History Panel -->
+    <section class="history-panel">
+      <div class="history-header">
+        <h2>GALAXY LOG</h2>
+        <button id="clear-history" class="btn-mini">Clear</button>
+      </div>
+      <ul id="history-list" class="history-list">
+        <li class="history-empty">No calculations logged yet.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
